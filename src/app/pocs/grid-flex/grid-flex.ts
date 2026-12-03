@@ -36,10 +36,12 @@ export class GridFlex implements OnInit {
   }
 
   getData(limit:number, offset:number) {
-    this.apiService.getLimitedPokemon(`pokemon?limit=${limit}&offset=${offset}`).subscribe({
+    this.apiService.getLimitedPokemon(`pokemon?limit=${limit}&offset=${offset}`)
+    .subscribe({
       next: (res: PokemonListResponse) => {
         this.pokemonDetails.set(res);
-        console.log(this.pokemonDetails());
+        console.log('got data')
+        // console.log(this.pokemonDetails());
       },
       error: (error: HttpErrorResponse) => {
         console.log(error);

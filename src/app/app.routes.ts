@@ -19,5 +19,13 @@ export const routes: Routes = [
   {
     path:"hoisting",
     loadComponent: () => import('./pocs/hoisting/hoisting').then(m=>m.Hoisting)
+  },
+  {
+    path:"interceptors",
+    loadComponent: () => import('./pocs/interceptor-uses/interceptor-uses').then(m=>m.InterceptorUses)
+  },
+  {
+    path:"content-projection",
+    loadComponent: () => import('./pocs/content-projection/content-projection').then(m=>m.ContentProjection)
   }
 ];

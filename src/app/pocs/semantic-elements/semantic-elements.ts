@@ -4,9 +4,11 @@ import { HttpErrorResponse } from '@angular/common/http';
 import { Pokemon } from '../../../types/pokemon.type';
 import { finalize } from 'rxjs';
 import { FavouritesBroadcast } from '../../services/favourites-broadcast';
+import { HectogramToKgPipe } from '../../hectogram-to-kg-pipe';
+import { Highlight } from '../../highlight';
 
 @Component({
-  imports: [],
+  imports: [HectogramToKgPipe,Highlight],
   selector: 'app-semantic-elements',
   styleUrl: './semantic-elements.css',
   templateUrl: './semantic-elements.html',

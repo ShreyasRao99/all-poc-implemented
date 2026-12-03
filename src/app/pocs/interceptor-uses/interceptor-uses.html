@@ -1,0 +1,25 @@
+@if (count() === 0) {
+  <div class="mx-2 row">
+    <div class="col-6">
+      <span>This button fires a single api call</span>
+      <button (click)="callAPIOnce()" class="mx-2 btn btn-primary btn-sm">Click me</button>
+    </div>
+    <div class="col-6">
+      <span
+        >This button makes two api calls with the second at a 2 second delay after
+        the first</span
+      >
+      <button (click)="callAPITwiceWDelay()" class="mx-2 btn btn-primary btn-sm">Click me</button>
+    </div>
+    <div class="col-6">
+      <span
+        >This button shows an error toast from interceptor</span
+      >
+      <button (click)="callAPIWError()" class="mx-2 btn btn-primary btn-sm">Click me</button>
+    </div>
+  </div>
+}
+
+@if (count() > 0) {
+  <div class="loader">Loading...</div>
+}

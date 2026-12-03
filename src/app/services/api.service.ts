@@ -1,5 +1,5 @@
 import { HttpClient } from '@angular/common/http';
-import { inject, Service } from '@angular/core';
+import { inject, Service, signal } from '@angular/core';
 import { environment } from '../../environments/environment.development';
 import { Observable } from 'rxjs';
 import { Pokemon, PokemonListResponse, PokemonTypeListResponse } from '../../types/pokemon.type';
@@ -7,6 +7,7 @@ import { Pokemon, PokemonListResponse, PokemonTypeListResponse } from '../../typ
 @Service()
 export class ApiService {
     private http = inject(HttpClient);
+    count = signal(0);
 
     getPokemonData(endpoint:string):Observable<Pokemon>{
         return this.http.get<Pokemon>(`${environment.pokeAPI}/${endpoint}`);

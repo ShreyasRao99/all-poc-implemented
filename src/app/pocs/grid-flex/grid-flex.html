@@ -5,7 +5,7 @@
         <button class="btn btn-sm btn-success">{{ type.name }}</button>
       }
     </div>
-    @for (pokemon of pokemonDetails()?.results; track pokemon.name) {
+    @for (pokemon of pokemonDetails()?.results; track $index) {
       <div class="col-3 my-3">
         <div class="card" style="width: 18rem">
           <div class="card-body">

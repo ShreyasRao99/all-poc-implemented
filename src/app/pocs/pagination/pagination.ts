@@ -1,4 +1,5 @@
-import { Component, computed, input, output, signal } from '@angular/core';
+import { Component, computed, inject, input, output, signal } from '@angular/core';
+import { ApiService } from '../../services/api.service';
 
 @Component({
   imports: [],
@@ -15,6 +16,7 @@ export class Pagination {
   offset = computed(()=>{
     return (this.pageNumber() - 1) * this.pageSize();
   })
+  apiService = inject(ApiService);
 
   pageSizeChange(event: Event) {
     const limit =  Number((event.target as HTMLSelectElement).value);

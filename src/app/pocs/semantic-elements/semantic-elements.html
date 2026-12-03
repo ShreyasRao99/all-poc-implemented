@@ -3,7 +3,7 @@
     Content Loading
   } @else {
     <title>Pokédex</title>
-    <article class="card p-4">
+    <article appHighlight color="lightyellow" class="card p-4">
       <button class="btn btn-primary btn-sm" (click)="markAsFavourite(pokemonDetails()?.id)" [disabled]="disableFavourite()">Mark As Favourite</button>
       <header>
         <h1>Name: {{ pokemonDetails()?.name }}</h1>
@@ -17,9 +17,9 @@
         <h3>Physical Attributes</h3>
         <dl>
           <dt>Height</dt>
-          <dd>0.4 m</dd>
+          <dd>{{pokemonDetails()?.height}}</dd>
           <dt>Weight</dt>
-          <dd>6 kg</dd>
+          <dd>{{pokemonDetails()?.weight|hectogramToKg}}</dd>
         </dl>
       </section>
       <section>

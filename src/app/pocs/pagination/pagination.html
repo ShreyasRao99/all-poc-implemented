@@ -1,7 +1,7 @@
 <div>
-    <button class="btn btn-primary btn-sm" (click)="changePage('prev')">Prev</button>
+    <button [disabled]="apiService.count()>0" class="btn btn-primary btn-sm" (click)="changePage('prev')">Prev</button>
     {{pageNumber()}}
-    <button class="btn btn-primary btn-sm" (click)="changePage('next')">Next</button>
+    <button [disabled]="apiService.count()>0" class="btn btn-primary btn-sm" (click)="changePage('next')">Next</button>
     <select class="mx-2" name="size" id="size" [value]="pageSize()" (change)="pageSizeChange($event)">
         <option value=5>5</option>
         <option value=10>10</option>
