@@ -4,8 +4,8 @@ import { HttpErrorResponse } from '@angular/common/http';
 import { Pokemon } from '../../../types/pokemon.type';
 import { finalize } from 'rxjs';
 import { FavouritesBroadcast } from '../../services/favourites-broadcast';
-import { HectogramToKgPipe } from '../../hectogram-to-kg-pipe';
-import { Highlight } from '../../highlight';
+import { HectogramToKgPipe } from '../../common/pipes/hectogram-to-kg-pipe';
+import { Highlight } from '../../common/directives/highlight';
 
 @Component({
   imports: [HectogramToKgPipe,Highlight],

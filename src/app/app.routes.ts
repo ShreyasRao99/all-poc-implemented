@@ -27,5 +27,9 @@ export const routes: Routes = [
   {
     path:"content-projection",
     loadComponent: () => import('./pocs/content-projection/content-projection').then(m=>m.ContentProjection)
+  },
+  {
+    path:"pokemon-todo",
+    loadComponent: () => import('./pocs/pokemon-todo/pokemon-todo').then(m=>m.PokemonTodo)
   }
 ];

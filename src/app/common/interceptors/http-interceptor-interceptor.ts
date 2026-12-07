@@ -1,8 +1,8 @@
 import { HttpErrorResponse, HttpInterceptorFn } from '@angular/common/http';
 import { inject } from '@angular/core';
-import { ApiService } from '../services/api.service';
-import { Toaster } from '../services/toaster';
-import { catchError, delay, finalize, throwError } from 'rxjs';
+import { catchError, finalize, throwError } from 'rxjs';
+import { ApiService } from '../../services/api.service';
+import { Toaster } from '../../services/toaster';
 
 export const spinnerInterceptor: HttpInterceptorFn = (req, next) => {
   const apiService = inject(ApiService);

@@ -26,4 +26,9 @@ export const pocList: PocList[] = [
     name: '5-Content Projection',
     route: '/content-projection',
   },
+  {
+    id: 6,
+    name: '6-Pokemon Todo',
+    route: '/pokemon-todo',
+  },
 ];

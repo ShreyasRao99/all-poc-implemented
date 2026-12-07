@@ -1,0 +1,7 @@
+<div class="mx-4">
+    <div class="flex flex-wrap flex-row gap-2">
+      @for (todo of todoService.filteredList(); track $index) {
+        <button (click)="onCaught(todo)" [ngClass]="{'btn-warning':todo.status === 'notCaught','btn-success':todo.status === 'caught'}" class="btn btn-sm btn-warning">{{ todo.name }}</button>
+      }
+    </div>
+</div>
