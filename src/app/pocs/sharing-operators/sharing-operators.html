@@ -1,0 +1,16 @@
+<div class="mx-4">
+  <div class="row">
+    <div class="col-3">
+      <p>Subscribe thrice and then once more with 3s delay. Expect 4 calls in network tab</p>
+      <button class="btn btn-primary btn-sm" (click)="getStarted1()">Go!</button>
+    </div>
+    <div class="col-3">
+      <p>Subscribe twice, this time use share. Only one api call made. Other subscriptions that come before the first one is resolved are shared the res</p>
+      <button class="btn btn-primary btn-sm" (click)="getStarted2()">Go!</button>
+    </div>
+    <div class="col-3">
+      <p>Subscribe twice again, this time use shareReplay. Only one api call made. Even on resolution of subscription new api is not called</p>
+      <button class="btn btn-primary btn-sm" (click)="getStarted3()">Go!</button>
+    </div>
+  </div>
+</div>

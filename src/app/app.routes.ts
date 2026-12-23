@@ -13,23 +13,46 @@ export const routes: Routes = [
   },
   {
     path: 'grid-flex',
+    loadComponent: () => import('./pocs/grid-flex/grid-flex').then((m) => m.GridFlex),
+  },
+  {
+    path: 'hoisting',
+    loadComponent: () => import('./pocs/hoisting/hoisting').then((m) => m.Hoisting),
+  },
+  {
+    path: 'interceptors',
     loadComponent: () =>
-      import('./pocs/grid-flex/grid-flex').then((m) => m.GridFlex),
+      import('./pocs/interceptor-uses/interceptor-uses').then((m) => m.InterceptorUses),
   },
   {
-    path:"hoisting",
-    loadComponent: () => import('./pocs/hoisting/hoisting').then(m=>m.Hoisting)
+    path: 'content-projection',
+    loadComponent: () =>
+      import('./pocs/content-projection/content-projection').then((m) => m.ContentProjection),
   },
   {
-    path:"interceptors",
-    loadComponent: () => import('./pocs/interceptor-uses/interceptor-uses').then(m=>m.InterceptorUses)
+    path: 'pokemon-todo',
+    loadComponent: () => import('./pocs/pokemon-todo/pokemon-todo').then((m) => m.PokemonTodo),
   },
   {
-    path:"content-projection",
-    loadComponent: () => import('./pocs/content-projection/content-projection').then(m=>m.ContentProjection)
+    path: 'pokemon-search',
+    loadComponent: () => import('./pocs/live-search/live-search').then((m) => m.LiveSearch),
   },
   {
-    path:"pokemon-todo",
-    loadComponent: () => import('./pocs/pokemon-todo/pokemon-todo').then(m=>m.PokemonTodo)
-  }
+    path: 'parallel-calls',
+    loadComponent: () =>
+      import('./pocs/parallel-calls/parallel-calls').then((m) => m.ParallelCalls),
+  },
+  {
+    path: 'share-ops',
+    loadComponent: () =>
+      import('./pocs/sharing-operators/sharing-operators').then((m) => m.SharingOperators),
+  },
+  {
+    path: 'subjects',
+    loadComponent: () => import('./pocs/subjects/subjects').then((m) => m.Subjects),
+  },
+  {
+    path: 'interop',
+    loadComponent: () => import('./pocs/interop/interop').then((m) => m.Interop),
+  },
 ];

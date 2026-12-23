@@ -31,4 +31,29 @@ export const pocList: PocList[] = [
     name: '6-Pokemon Todo',
     route: '/pokemon-todo',
   },
+  {
+    id: 7,
+    name: '7-Pokemon Live Search',
+    route: '/pokemon-search',
+  },
+  {
+    id: 8,
+    name: "8-RxJS Op's",
+    route: '/parallel-calls',
+  },
+  {
+    id: 9,
+    name: "9-Sharing Operators",
+    route: '/share-ops',
+  },
+  {
+    id: 9,
+    name: "10-Subjects",
+    route: '/subjects',
+  },
+  {
+    id: 10,
+    name: "10-Singal To Obs and Vice Versa",
+    route: '/interop',
+  },
 ];

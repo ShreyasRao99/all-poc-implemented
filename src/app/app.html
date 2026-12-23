@@ -1,3 +1,8 @@
-<button (click)="changeTheme(commonService.theme())" class="btn btn-success btn-sm m-3">Change to {{commonService.theme() === 'light' ? 'Dark' : 'Light'}}</button>
+<button
+  (click)="changeTheme(commonService.theme())"
+  [ngClass]="commonService.theme() === 'light' ? 'btn-dark' : 'btn-light'"
+  class="btn btn-sm m-3"
+>
+  Change to {{ commonService.theme() === 'light' ? 'Dark' : 'Light' }}
+</button>
 <app-poc-nav [attr.data-theme]="commonService.theme()"></app-poc-nav>
-

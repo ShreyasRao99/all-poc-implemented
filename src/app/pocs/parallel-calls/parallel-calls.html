@@ -1,0 +1,38 @@
+<div class="mx-4">
+  <div class="row">
+    <div class="col-3">
+      <i>forkJoin - If one fails all fail</i>
+      @if (dashboard$ | async; as dashboard) {
+        <h2>Pokémon List</h2>
+        <p>{{ dashboard.list.results.length }}</p>
+
+        <h2>Type</h2>
+        <p>{{ dashboard.type.name }}</p>
+
+        <h2>Featured Pokémon</h2>
+        <p>{{ dashboard.featured.name }}</p>
+      }
+    </div>
+    <div class="col-3">
+        @if (combined$ | async; as combined) {
+        <h2>Pokémon List</h2>
+        <p>{{ combined.list.results.length }}</p>
+
+        <h2>Type</h2>
+        <p>{{ combined.type.name }}</p>
+
+        <h2>Featured Pokémon</h2>
+        <p>{{ combined.featured.name }}</p>
+      }
+    </div>
+    <div class="col-3">
+        <button class="btn btn-primary btn-sm" (click)="concatMapExample()">ConcatMap Ex</button>
+    </div>
+    <div class="col-3">
+        <button class="btn btn-primary btn-sm" (click)="mergeMapExample()">MergeMap Ex</button>
+    </div>
+    <div class="col-3">
+        <button class="btn btn-primary btn-sm" (click)="retryExample()">Retry Ex</button>
+    </div>
+  </div>
+</div>

@@ -6,18 +6,26 @@ import { Pokemon, PokemonListResponse, PokemonTypeListResponse } from '../../typ
 
 @Service()
 export class ApiService {
-    private http = inject(HttpClient);
-    count = signal(0);
+  private http = inject(HttpClient);
+  count = signal(0);
 
-    getPokemonData(endpoint:string):Observable<Pokemon>{
-        return this.http.get<Pokemon>(`${environment.pokeAPI}/${endpoint}`);
-    }
+  getDataFromURL(url: string) {
+    return this.http.get<Pokemon>(url);
+  }
 
-    getLimitedPokemon(endpoint:string):Observable<PokemonListResponse>{
-        return this.http.get<PokemonListResponse>(`${environment.pokeAPI}/${endpoint}`);
-    }
+  getPokemonData(endpoint: string): Observable<Pokemon> {
+    return this.http.get<Pokemon>(`${environment.pokeAPI}/${endpoint}`);
+  }
 
-    getPokemonTypes(endpoint:string):Observable<PokemonTypeListResponse>{
-        return this.http.get<PokemonTypeListResponse>(`${environment.pokeAPI}/${endpoint}`);
-    }
+  getPikachu(): Observable<Pokemon> {
+    return this.http.get<Pokemon>(`${environment.pokeAPI}/pokemon/pikachu`);
+  }
+
+  getLimitedPokemon(endpoint: string): Observable<PokemonListResponse> {
+    return this.http.get<PokemonListResponse>(`${environment.pokeAPI}/${endpoint}`);
+  }
+
+  getPokemonTypes(endpoint: string): Observable<PokemonTypeListResponse> {
+    return this.http.get<PokemonTypeListResponse>(`${environment.pokeAPI}/${endpoint}`);
+  }
 }

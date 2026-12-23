@@ -1,0 +1,9 @@
+<div class="mx-4">
+  <div>{{ interval$ | async }} using async</div>
+  <div>{{ intervalSignal() }} using toSignal()</div>
+  <label for="search" class="form-label">Search Pokemon</label>
+  <input id="search" class="form-control" type="text" (input)="callAPI($event)" />
+  <span>Element : {{elemSubject$|async}}</span><button class="btn btn-sm btn-primary mx-2" (click)="changeElem('Fire')">Change to Fire as beh subject</button><br>
+  <span>Element : {{elemSignal()}}</span><button class="btn btn-sm btn-primary mx-2" (click)="changeElem('Fire')">Change to Fire as signal</button>
+  <pre>Pokemon Data : {{pokemonData()|json}}</pre>
+</div>
