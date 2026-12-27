@@ -1,0 +1,21 @@
+<div class="mx-4">
+  <form [formGroup]="form"><app-custom-input formControlName="name"></app-custom-input></form>
+  @let disabled = form.controls.name.disabled;
+  @if (disabled) {
+    <button
+      class="btn btn-primary btn-sm"
+      (click)="form.controls.name.enable(); formState().disabled = false"
+    >
+      Enable
+    </button>
+  } @else {
+    <button
+      class="btn btn-primary btn-sm"
+      (click)="form.controls.name.disable(); formState().disabled = true"
+    >
+      Disable
+    </button>
+  }
+  <pre>{{ formState().value }}</pre>
+  <pre>Disabled ? {{ formState().disabled }}</pre>
+</div>

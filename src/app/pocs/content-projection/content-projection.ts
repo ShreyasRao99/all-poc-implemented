@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { PokemonCard } from '../../common/pokemon-card/pokemon-card';
+import { PokemonCard } from '../../common/components/pokemon-card/pokemon-card';
 
 @Component({
   imports: [PokemonCard],

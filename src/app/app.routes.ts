@@ -55,4 +55,12 @@ export const routes: Routes = [
     path: 'interop',
     loadComponent: () => import('./pocs/interop/interop').then((m) => m.Interop),
   },
+  {
+    path: 'custom-input',
+    loadComponent: () => import('./pocs/custom-input-form/custom-input-form').then((m) => m.CustomInputForm),
+  },
+  {
+    path: 'mem-leak-fix',
+    loadComponent: () => import('./pocs/mem-leak-fix/mem-leak-fix').then((m) => m.MemLeakFix),
+  },
 ];

@@ -56,4 +56,14 @@ export const pocList: PocList[] = [
     name: "10-Singal To Obs and Vice Versa",
     route: '/interop',
   },
+  {
+    id: 11,
+    name: "11-Custom Form Input w FormGroup",
+    route: '/custom-input',
+  },
+  {
+    id: 12,
+    name: "12-Fix the memory leak",
+    route: '/mem-leak-fix',
+  },
 ];
