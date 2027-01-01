@@ -58,12 +58,27 @@ export const pocList: PocList[] = [
   },
   {
     id: 11,
-    name: "11-Custom Form Input w FormGroup",
+    name: "11-Control Val Accessor",
     route: '/custom-input',
   },
   {
     id: 12,
     name: "12-Fix the memory leak",
     route: '/mem-leak-fix',
+  },
+  {
+    id: 13,
+    name: "13-Optimizing list",
+    route: '/list',
+  },
+  {
+    id: 14,
+    name: "14-Using Effects",
+    route: '/effects',
+  },
+  {
+    id: 15,
+    name: "15-Optimize Table",
+    route: '/optimize-table',
   },
 ];

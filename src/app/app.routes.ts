@@ -63,4 +63,16 @@ export const routes: Routes = [
     path: 'mem-leak-fix',
     loadComponent: () => import('./pocs/mem-leak-fix/mem-leak-fix').then((m) => m.MemLeakFix),
   },
+  {
+    path: 'list',
+    loadComponent: () => import('./pocs/list/list').then((m) => m.List),
+  },
+  {
+    path: 'effects',
+    loadComponent: () => import('./pocs/effects/effects').then((m) => m.Effects),
+  },
+  {
+    path: 'optimize-table',
+    loadComponent: () => import('./pocs/app-pokedex-page/app-pokedex-page').then((m) => m.AppPokedexPage),
+  },
 ];

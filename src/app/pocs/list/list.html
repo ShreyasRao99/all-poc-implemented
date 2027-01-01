@@ -1,0 +1,5 @@
+<div class="mx-4">
+    <label for="list" class="form-label"></label>
+    <input type="text" class="form-control"><button (click)="load()" class="btn btn-primary mt-2">Go</button>
+    @for (name of rows(); track name) { <pre>{{ name }}</pre> }
+</div>
